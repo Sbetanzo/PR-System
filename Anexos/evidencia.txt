@@ -1,0 +1,43 @@
+Server [localhost]:
+Database [postgres]:
+Port [5432]:
+Username [postgres]:
+Contraseña para usuario postgres:
+
+psql (16.10)
+ADVERTENCIA: El código de página de la consola (850) difiere del código
+            de página de Windows (1252).
+            Los caracteres de 8 bits pueden funcionar incorrectamente.
+            Vea la página de referencia de psql «Notes for Windows users»
+            para obtener más detalles.
+Digite «help» para obtener ayuda.
+
+postgres=# \dn
+    Listado de esquemas
+ Nombre |       Due±o
+--------+-------------------
+ prb    | postgres
+ public | pg_database_owner
+(2 filas)
+
+
+postgres=# \dt prb.*
+            Listado de relaciones
+ Esquema |     Nombre      | Tipo  |  Due±o
+---------+-----------------+-------+----------
+ prb     | audit_log       | tabla | postgres
+ prb     | cliente         | tabla | postgres
+ prb     | habitacion      | tabla | postgres
+ prb     | habitacion_foto | tabla | postgres
+ prb     | habitacion_tipo | tabla | postgres
+ prb     | hotel           | tabla | postgres
+ prb     | pago            | tabla | postgres
+ prb     | precio_diario   | tabla | postgres
+ prb     | reserva         | tabla | postgres
+(9 filas)
+
+
+postgres=# SELECT * FROM prb.cliente;
+ cliente_id | nombre | apellido |     correo      |    telefono     |         creado_en
+------------+--------+----------+-----------------+-----------------+----------------------------
+          1 | Julian    | Prieto    | julian@email.com | +56 9 2834 0874 | 2026-03-25 18:28

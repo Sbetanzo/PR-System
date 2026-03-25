@@ -1,0 +1,2 @@
+Pacific Reef es una aplicación web que permite a los usuarios buscar disponibilidad de habitaciones, realizar reservas y efectuar pagos en línea.
+El sistema también incluye funcionalidades administrativas para gestionar habitaciones, precios, reservas y usuarios.
